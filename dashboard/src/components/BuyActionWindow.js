@@ -13,15 +13,33 @@ const BuyActionWindow = ({ uid }) => {
 
   const { closeBuyWindow } = useContext(GeneralContext);
 
-  const handleBuyClick = () => {
-    axios.post("https://tradstocx.onrender.com/newOrder", {
-      name: uid,
-      qty: stockQuantity,
-      price: stockPrice,
-      mode: "BUY",
-    });
+  const handleBuyClick = async (e) => {
+    e.preventDefault();
 
-    closeBuyWindow();
+    try {
+      console.log("Buy clicked");
+      console.log("Stock UID:", uid);
+
+      const response = await axios.post(
+        "https://tradstocx.onrender.com/newOrder",
+        {
+          name: uid,
+          qty: Number(stockQuantity),
+          price: Number(stockPrice),
+          mode: "BUY",
+        },
+      );
+
+      console.log("Server response:", response.data);
+
+      alert("Order placed successfully!");
+      closeBuyWindow();
+    } catch (error) {
+      console.error("Order failed:", error);
+      console.error("Server response:", error.response?.data);
+
+      alert(`Order failed: ${error.response?.data?.message || error.message}`);
+    }
   };
 
   const handleCancelClick = () => {
@@ -59,9 +77,13 @@ const BuyActionWindow = ({ uid }) => {
       <div className="buttons">
         <span>Margin required ₹140.65</span>
         <div>
-          <Link className="btn btn-blue" onClick={handleBuyClick}>
+          <button
+            type="button"
+            className="btn btn-blue"
+            onClick={handleBuyClick}
+          >
             Buy
-          </Link>
+          </button>
           <Link to="" className="btn btn-grey" onClick={handleCancelClick}>
             Cancel
           </Link>
