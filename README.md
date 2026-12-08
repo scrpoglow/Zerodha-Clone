@@ -1,6 +1,7 @@
 # TradStocX 
 
-**TradStocX** is a full-stack stock trading platform inspired by Zerodha, developed using the MERN stack. It replicates the core interface and experience of an online stock trading application, featuring a landing page, interactive trading dashboard, stock watchlist, holdings, and backend API integration.
+- It is a full-stack stock trading platform inspired by Zerodha, developed using the MERN stack. It replicates the core interface and experience of an online stock trading application, featuring a landing page, interactive trading dashboard, stock watchlist, holdings, and backend API integration.
+ 
 ---
 
 ## Live Demo
