@@ -7,6 +7,7 @@
 
 Explore the deployed application:
 
+| Component | Live Demo |
 |---|---|
 | Landing Page (User View) | [Visit Website](https://tradstocx-userview.onrender.com) |
 | Trading Dashboard | [Open Dashboard](https://tradstocx-overview.onrender.com) |
@@ -47,7 +48,7 @@ Explore the deployed application:
 
 ### Trading Dashboard
 
-![TradstocX Trading Dashboard](screenshots/dashboard.png)
+![TradstocX Trading Dashboard](images/dashboard.png)
 
 ---
 
@@ -188,4 +189,4 @@ This application does not provide actual stock trading, investment services, or 
 
 **Madhura**
 
-- GitHub: [](https://github.com/scrpoglow)
+- GitHub: [https://github.com/scrpoglow](https://github.com/scrpoglow)
