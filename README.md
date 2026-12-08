@@ -143,7 +143,7 @@ cd ../backend
 npm install
 ```
 
-### Step 3: Configure Environment Variables
+### Configure Environment Variables
 
 Create a `.env` file inside the backend folder.
 
@@ -152,7 +152,7 @@ PORT=your_port_connection
 MONGO_URL=your_mongodb_connection_string
 ```
 
-### Step 4: Run the Application
+### Run the Application
 
 Open three separate terminals.
 
